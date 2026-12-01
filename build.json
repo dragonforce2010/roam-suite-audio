@@ -1,0 +1,20 @@
+{
+  "name": "Roam Suite: audio",
+  "version": "0.1.0",
+  "main": "extension.js",
+  "sourceCommit": "ca4cf7d8870a91d786026c009efaa778cc8586d3",
+  "dirty": false,
+  "sha256": "a186ad6294d35f5889bcd625760fcbe303b459deaf8a4e4592cd2e1d07ca2f41",
+  "bytes": 73245,
+  "inputs": [
+    "packages/audio/src/demo.ts",
+    "packages/audio/src/index.ts",
+    "packages/audio/src/lifecycle.ts",
+    "packages/audio/src/model.ts",
+    "packages/audio/src/player.ts",
+    "packages/audio/src/repository.ts",
+    "packages/audio/src/subtitles.ts",
+    "packages/core/src/index.ts",
+    "packages/core/src/roam.ts"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "books": [
+    {
+      "id": "test-book-001",
+      "title": "端到端测试书 E2E",
+      "author": "Test Author",
+      "highlights": [
+        {
+          "id": "test-h1",
+          "chapterId": "1",
+          "chapter": "第一章",
+          "text": "第一条划线\n保留换行、中文和 [[TEST Linked Page]]。"
+        },
+        {
+          "id": "test-h2",
+          "chapterId": "2",
+          "chapter": "第二章",
+          "text": "第二条划线：| 反斜线 \\ 和空白。"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "test-r1",
+          "chapterId": "1",
+          "chapter": "第一章",
+          "text": "我自己的测试想法。"
+        }
+      ]
+    }
+  ]
+}
