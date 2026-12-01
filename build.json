@@ -2,9 +2,9 @@
   "name": "Roam Suite: audio",
   "version": "0.1.0",
   "main": "extension.js",
-  "sourceCommit": "ca4cf7d8870a91d786026c009efaa778cc8586d3",
+  "sourceCommit": "85854a62e4095ef5880da8ac2e1f2e82b1b2c5fa",
   "dirty": false,
-  "sha256": "a186ad6294d35f5889bcd625760fcbe303b459deaf8a4e4592cd2e1d07ca2f41",
+  "sha256": "fdeae309e442fb6b747ff99bfa3d27e7537408bcc9f3ebf84620a3e83ef8e7cc",
   "bytes": 73245,
   "inputs": [
     "packages/audio/src/demo.ts",

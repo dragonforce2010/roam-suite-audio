@@ -1,3 +1,6 @@
 node_modules/
 source/node_modules/
 source/dist/
+extension.js
+extension.js.map
+extension.css
