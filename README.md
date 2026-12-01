@@ -1,3 +1,7 @@
+> **Superseded by [Roam Suite: Listening Notes](https://github.com/dragonforce2010/roam-suite-listening-notes)** — a docked player with timestamps while you type. This v0.1 extension is no longer developed.
+>
+> **已由 [Roam Suite: Listening Notes](https://github.com/dragonforce2010/roam-suite-listening-notes) 取代**，本 v0.1 扩展不再维护。
+
 # Roam Suite: Audio
 
 **Cut A–B clips from podcasts, interviews and lectures, save them as Roam blocks with your notes, and replay exactly that range — for [Roam Research](https://roamresearch.com), ported from a Logseq plugin.**
